@@ -1,6 +1,6 @@
 ### César Guarecuco Vega · Data Scientist en Valdivia, Chile
 
-Construyo paneles en Power BI, automatizo planillas e informes con Python, Excel y Google Apps Script, y desarrollo sistemas de seguimiento estudiantil para instituciones educativas. Soy el responsable de **[Sivax Intelligence](https://sivax-intelligent.netlify.app/)**.
+Construyo paneles en Power BI, automatizo planillas e informes con Python, Excel y Google Apps Script, y desarrollo sistemas de seguimiento estudiantil para instituciones educativas. Soy el responsable de **[Sivax Intelligence](https://sivax.cl/)**.
 
 #### Áreas de experiencia
 
@@ -47,4 +47,4 @@ Técnico de Nivel Superior en Informática y Data Science (con distinción) · D
 
 #### Contacto
 
-[sivax.contacto@gmail.com](mailto:sivax.contacto@gmail.com) · [Sivax Intelligence](https://sivax-intelligent.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/cesar-guarecuco-vega-0b110324a/)
+[sivax.contacto@gmail.com](mailto:sivax.contacto@gmail.com) · [Sivax Intelligence](https://sivax.cl/) · [LinkedIn](https://www.linkedin.com/in/cesar-guarecuco-vega-0b110324a/)
